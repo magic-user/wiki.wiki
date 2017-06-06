@@ -1,4 +1,4 @@
-# Welcome to the Magic UG open source wiki.
+# Welcome to the Magic UG Open Source wiki.
 
 * [[Tooling]]
 * [Access to IBMi](Access)
