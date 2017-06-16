@@ -1,1 +1,1 @@
-* [Meeting June 22, Git](June 22 2017 Meeting)
+* [Meeting June 22, Git](June 22 Meeting)
