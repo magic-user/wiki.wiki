@@ -1,4 +1,4 @@
-# June 23 2017
+# June 22 2017
 This sessions is learning on how to use git as the open source communication mechanism.
 
 ## Prepare 
