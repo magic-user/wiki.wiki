@@ -9,6 +9,7 @@ You should:
 * Create a GitHub account
 * Play with your GitHub account
 * Play with your local Git
+* [Access to IBMi](Access)
 
 ## Session Contents
 
