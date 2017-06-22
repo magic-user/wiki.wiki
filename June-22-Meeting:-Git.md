@@ -13,24 +13,44 @@ You should:
 
 ## Session Contents
 
-### The Gut of Git
-* [[What is Git]]
-* [[Repositories]]
-  * Working Directory
-  * Index
-  * Repository 
-* Commits
-* Branches
-* [Remotes](Git_Remotes)
+### The Gut of Git I
+* [What is Git](git-what-is-git)
+* [Repositories](git-repositories)
+  * [Working Directory](git-working-directory)
+  * [Index](git-index)
+  * [Repository](git-repositories) 
 
-### Remote Actions
+### Local Actions I
+* [Create a Repository](git-create-a-repository)
+* [Make Changes](git-make-changes)
+* [Add Changes to Index](git-add-changes-to-index)
+* [Commit Your Changes](git-commit-changes)
+
+### The Gut of Git II
+* [Commits](git-commits)
+
+### Remote Actions I
+* [Creating a GitHub Repository](git-create-github-repository)
+* [Cloning the Repository to your directory](git-clone-directory)
+* [Forking a GitHub Repository](git-fork-github-repository)
+* [Creating a Pull Request](git-create-pull-request)
+* [Merge a Pull Request](git-merge-pull-request)
+
+### The Gut of Git III
+* [Remotes](git-remotes)
+
+### Local Actions II
+* [Make Changes](git-make-changes)
+* [Add Changes to Index](add-changes-to-index)
+* [Commit Your Changes](git-commit-changes)
+* [Add a Remote](git-add-a-remote)
+* [Push Changes](git-push-changes)
+
+* [Branches](git-branches)
+
+### Remote Actions II
 * Creating a GitHub Repository
 * Cloning the Repository to your directory
 * Forking a GitHub Repository
 * Creating a Pull Request
 * Merge a Pull Request
-
-### Local Actions
-* Make Changes
-* Commit your changes
-* Push Changes
