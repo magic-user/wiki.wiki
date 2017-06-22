@@ -21,7 +21,7 @@ You should:
   * Repository 
 * Commits
 * Branches
-* Remotes
+* [[Remotes]](Git Remotes)
 
 ### Remote Actions
 * Creating a GitHub Repository
