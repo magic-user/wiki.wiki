@@ -47,9 +47,6 @@ You should:
 * [Cloning the Repository to your directory](git-clone)
 
 ### Local Actions III
-* [Make Changes](git-make-changes)
-* [Add Changes to Index](add-changes-to-index)
-* [Commit Your Changes](git-commit-changes)
 * [Add a Remote](git-add-a-remote)
 * [Push Changes](git-push-changes)
 
