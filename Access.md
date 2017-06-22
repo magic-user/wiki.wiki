@@ -1,5 +1,10 @@
-## Access To IBMi
+## First Time Access To IBMi
+1. putty <user>@magic.magic-ug.org
+2. <password>
+3. echo 'exec /Qopensys/QIBM/ProdData/OPS/tools/bin/bash' > .profile
+4. echo 'export PS1="\v:\h@\w> \[$(tput sgr0)\]"' > .bashrc
+5. exit
 
-1. Create an account at xxxx
-2. Step 2
-3. Step 3
+## Second Time Access To IBMi
+1. putty <user>@magic.magic-ug.org
+2. <password>
