@@ -13,11 +13,12 @@ You should:
 ## Session Contents
 
 ### The Gut of Git
-* [[GIT/What is Git|]]
-* Repositories
+* [[What is Git]]
+* [[Repositories]]
   * Working Directory
-  * The Index
-  * Commits
+  * Index
+  * Repository 
+* Commits
 * Branches
 * Remotes
 
@@ -25,11 +26,10 @@ You should:
 * Creating a GitHub Repository
 * Cloning the Repository to your directory
 * Forking a GitHub Repository
+* Creating a Pull Request
+* Merge a Pull Request
 
 ### Local Actions
-* Clone a Repository
 * Make Changes
 * Commit your changes
 * Push Changes
-* Creating a Pull Request
-* Merge a Pull Request
