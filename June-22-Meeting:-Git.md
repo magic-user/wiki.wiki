@@ -13,7 +13,7 @@ You should:
 ## Session Contents
 
 ### The Gut of Git
-* What is Git
+* [[GIT/What is Git|]]
 * Repositories
   * Working Directory
   * The Index
