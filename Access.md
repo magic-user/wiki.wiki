@@ -8,3 +8,6 @@
 ## Second Time Access To IBMi
 1. putty \<user\>@magic.magic-ug.org
 2. \<password\>
+
+## Basic BASH commands
+* ls -al (dir)
