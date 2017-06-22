@@ -36,9 +36,6 @@ You should:
 * [Remotes](git-remotes)
 
 ### Local Actions II
-* [Make Changes](git-make-changes)
-* [Add Changes to Index](add-changes-to-index)
-* [Commit Your Changes](git-commit-changes)
 * [Add a Remote](git-add-a-remote)
 * [Push Changes](git-push-changes)
 
