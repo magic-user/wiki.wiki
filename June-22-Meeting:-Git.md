@@ -31,10 +31,6 @@ You should:
 
 ### Remote Actions I
 * [Creating a GitHub Repository](git-create-github-repository)
-* [Cloning the Repository to your directory](git-clone-directory)
-* [Forking a GitHub Repository](git-fork-github-repository)
-* [Creating a Pull Request](git-create-pull-request)
-* [Merge a Pull Request](git-merge-pull-request)
 
 ### The Gut of Git III
 * [Remotes](git-remotes)
@@ -46,11 +42,20 @@ You should:
 * [Add a Remote](git-add-a-remote)
 * [Push Changes](git-push-changes)
 
-* [Branches](git-branches)
-
 ### Remote Actions II
-* Creating a GitHub Repository
-* Cloning the Repository to your directory
-* Forking a GitHub Repository
-* Creating a Pull Request
-* Merge a Pull Request
+* [Forking a GitHub Repository](git-fork-github-repository)
+* [Cloning the Repository to your directory](git-clone)
+
+### Local Actions III
+* [Make Changes](git-make-changes)
+* [Add Changes to Index](add-changes-to-index)
+* [Commit Your Changes](git-commit-changes)
+* [Add a Remote](git-add-a-remote)
+* [Push Changes](git-push-changes)
+
+### Remote Actions III
+* [Creating a Pull Request](git-create-pull-request)
+* [Merge a Pull Request](git-merge-pull-request)
+
+### The Gut of Git IV
+* [Branches](git-branches)
