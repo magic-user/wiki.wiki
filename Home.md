@@ -10,3 +10,4 @@ Setup Document for Connectivity [http://www.magic-ug.org/2017/06/03/ibm-i-open-s
 * [Meetings](Meetings)
 
 
+![image](https://github.com/magic-user/wiki/blob/master/initial_setup_document/2017-06-28_1832.png)
