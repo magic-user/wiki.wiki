@@ -8,15 +8,15 @@ vi remains very popular today in spite of the development and widespread availab
 ## Using vi on the IBM i
 vi has a command mode and a text mode. To go into command mode press the escape key. There are various key into text mode. One frequently used one is the insert key or just 'i'.
 
-## Leaving vi without saving
+### Leaving vi without saving
 * press escape going into command mode
 * press the following key sequence :q! and then enter
 
-## Leave vi with saving
+### Leave vi with saving
 * press escape going into command mode
 * press the following key sequence :wq and then enter
 
-## Save and stay
+### Save and stay
 * press escape going into command mode
 * press the following key sequence :w and then enter
 
