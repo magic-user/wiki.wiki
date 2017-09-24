@@ -15,4 +15,4 @@
 * echo 'this is line 2' >> file1.txt // append this to the file
 
 ## Editing files
-* [vi](vi \<filename\>)
+* [[vi \<filename\>|vi]]
