@@ -13,3 +13,6 @@
 * ls -al (dir)
 * echo 'this is my text' > file1.txt // create a new file
 * echo 'this is line 2' >> file1.txt // append this to the file
+
+## Editing files
+* vi <filename> 
