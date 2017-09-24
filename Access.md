@@ -15,5 +15,4 @@
 * echo 'this is line 2' >> file1.txt // append this to the file
 
 ## Editing files
-* vi \<filename\>
-* [[vi|more information on vi]] 
+* [[vi|vi \<filename\>]]
